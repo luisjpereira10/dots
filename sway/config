@@ -265,3 +265,6 @@ workspace 1 output eDP-1
 workspace 2 output HDMI-A-1
 output eDP-1 position 0 0
 output HDMI-A-1 position 1920 0
+
+exec mako
+
