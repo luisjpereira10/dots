@@ -80,6 +80,11 @@ window#waybar {
     color: @yellow_br;
 }
 
+#custom-weather {
+    padding: 0 10px;
+    color: @aqua;
+}
+
 #cpu {
     color: @aqua;
 }

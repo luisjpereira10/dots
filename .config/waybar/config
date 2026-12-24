@@ -10,7 +10,8 @@
         "sway/window"
     ],
     "modules-center": [
-        "clock"
+        "clock",
+        "custom/weather"
     ],
     "modules-right": [
         "pulseaudio",
@@ -32,6 +33,12 @@
     "clock": {
         "format": "{:%H:%M  |  %d %b}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+     "custom/weather": {
+        "exec": "curl -sf 'https://wttr.in/?format=%c+%t' || echo 'N/A'",
+        "interval": 1800,
+        "tooltip": true,
+        "tooltip-format": "{}"
     },
     "cpu": {
         "format": " {usage}%",
