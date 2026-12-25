@@ -38,7 +38,8 @@
         "exec": "curl -sf 'https://wttr.in/?format=%c+%t' || echo 'N/A'",
         "interval": 1800,
         "tooltip": true,
-        "tooltip-format": "{}"
+        "tooltip-format": "{}",
+        "on-click": "foot -a weather-popup -e sh -c \"curl -s 'https://wttr.in/' | less -R\""
     },
     "cpu": {
         "format": " {usage}%",
