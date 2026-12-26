@@ -10,6 +10,7 @@
         "sway/window"
     ],
     "modules-center": [
+        "mpris",
         "clock",
         "custom/weather"
     ],
@@ -30,6 +31,13 @@
     },
     "sway/window": {
         "max-length": 50
+    },
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": "{status_icon} <i>{dynamic}</i>",
+        "player-icons": { "default": "▶", "spotify": "" },
+        "status-icons": { "paused": "⏸" },
+        "max-length": 35
     },
     "clock": {
         "format": "{:%H:%M  |  %d %b}",
