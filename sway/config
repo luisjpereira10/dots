@@ -85,7 +85,7 @@ output * bg ~/Imágenes/wallpapers/wolf.jpg fill
     bindsym $mod+Shift+c reload
 
     # Exit sway (logs you out of your Wayland session)
-    bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
+    bindsym $mod+Shift+e exec wlogout -b 4 -T 380 -B 380 -L 250 -R 250
 
     # Audio (laptop Fn keys + USB keyboard fallback with $mod)
     bindsym --locked XF86AudioMute exec wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
