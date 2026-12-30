@@ -22,6 +22,7 @@
         "memory",
         "backlight",
         "battery",
+        "custom/power",
         "tray"
     ],
      "sway/workspaces": {
@@ -91,6 +92,11 @@
             "default": ["", "", ""]
         },
         "on-click": "pavucontrol"
+    },
+        "custom/power": {
+        "format": "⏻",
+        "on-click": "wlogout -b 4 -T 420 -B 420 -L 350 -R 350",
+        "tooltip": false
     },
     "tray": {
         "spacing": 8

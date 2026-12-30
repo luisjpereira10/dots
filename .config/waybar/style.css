@@ -130,3 +130,8 @@ window#waybar {
 #battery.critical:not(.charging) {
     color: @red_br;
 }
+
+#custom-power {
+    padding-right: 10px;
+    margin-right: 2px;
+}
