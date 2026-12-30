@@ -1,0 +1,55 @@
+/* Transparent dark overlay over Sway */
+window {
+    background-color: rgba(29, 32, 33, 0.45); /* Gruvbox bg0 translucent */
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", sans-serif;
+}
+
+/* Compact horizontal button styling */
+button {
+    background-color: rgba(40, 40, 40, 0.78); /* Gruvbox bg1 semi-transparent */
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgba(235, 219, 178, 0.25);
+    border-radius: 20px;
+    color: #ebdbb2; /* Gruvbox fg1 */
+    font-size: 18px;
+    font-weight: bold;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    margin: 10px;
+    background-repeat: no-repeat;
+    background-position: center 25%;
+    background-size: 30%;
+}
+
+button:hover, button:focus {
+    background-color: rgba(60, 56, 54, 0.92); /* Gruvbox bg2 */
+}
+
+/* Lock - Gruvbox aqua */
+#lock {
+    border-color: rgba(142, 192, 124, 0.85);
+    color: #8ec07c;
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
+}
+
+/* Suspend - Gruvbox yellow */
+#suspend {
+    border-color: rgba(250, 189, 47, 0.85);
+    color: #fabd2f;
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
+}
+
+/* Reboot - Gruvbox orange */
+#reboot {
+    border-color: rgba(254, 128, 25, 0.85);
+    color: #fe8019;
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
+}
+
+/* Shutdown - Gruvbox red */
+#shutdown {
+    border-color: rgba(251, 73, 52, 0.85);
+    color: #fb4934;
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
+}
